@@ -1,0 +1,6 @@
+langgraph
+langchain
+streamlit
+pydantic
+pytest
+
